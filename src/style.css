@@ -487,3 +487,5 @@ html[dir="ltr"] .detail__ar{text-align:left}
 
 .credit-line{display:flex;align-items:center;gap:6px;padding-top:14px;font-size:10.5px;color:#5A6669;letter-spacing:.01em}
 .credit-line b{color:#7C8B8E;font-weight:600}
+
+@media (min-width:1024px){.stage-col .body-wrap{inset:28px 0 12px}}

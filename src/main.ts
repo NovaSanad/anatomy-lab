@@ -32,6 +32,7 @@ let data: Data;
 let lang: Lang = 'en';
 let layer = 'skin';
 let openId: string | null = null;
+let selId: string | null = 'shoulder';
 let installPrompt: any = null;
 
 window.addEventListener('beforeinstallprompt', (e) => {
@@ -158,6 +159,8 @@ function icon(name: string) {
   return `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p[name]}</svg>`;
 }
 
+function isDesktop() { return window.matchMedia('(min-width:1024px)').matches; }
+
 function study() {
   const layers = [
     ['skin', lang === 'ar' ? 'الجلد' : 'Skin'], ['bones', lang === 'ar' ? 'العظام' : 'Bones'],
@@ -180,6 +183,14 @@ function study() {
           `<button class="chip ${k === layer ? 'is-on' : ''}" data-layer="${k}">${l}</button>`).join('')}</div>
         <div class="study__stage"><div class="stage-grid"></div><div class="body-wrap">${BODY_SVG}</div></div>
       </div>
+      <aside class="panel">${(() => {
+        const r = selId ? data.regions.find((x) => x.id === selId) : null;
+        if (r) return detailMarkup(r);
+        return `<div class="sheet"><div class="sheet__head"><div class="detail__names">
+          <div class="detail__en">${lang === 'ar' ? 'اختار منطقة' : 'Pick a region'}</div></div></div>
+          <div class="detail__body"><p class="t-sm muted">${lang === 'ar'
+            ? 'دوس على أي نقطة على الجسم أو من القايمة على الشمال.' : 'Tap a point on the body or choose from the list on the left.'}</p></div></div>`;
+      })()}</aside>
     </div>
   </div>`);
   const svg = app.querySelector<SVGElement>('#bodySvg')!;
@@ -190,87 +201,244 @@ function study() {
     svg.dataset.active = layer;
     app.querySelectorAll('[data-layer]').forEach((c) => c.classList.toggle('is-on', (c as HTMLElement).dataset.layer === layer));
   });
-  app.querySelectorAll<HTMLElement>('[data-region]').forEach((el) => el.onclick = () => open(el.dataset.region!));
-  app.querySelectorAll<SVGElement>('.hot').forEach((h) => h.addEventListener('click', () => open((h as SVGElement).dataset.region!)));
+  const select = (id: string) => {
+    if (isDesktop()) { selId = id; study(); } else { open(id); }
+  };
+  app.querySelectorAll<HTMLElement>('[data-region]').forEach((el) => el.onclick = () => select(el.dataset.region!));
+  app.querySelectorAll<SVGElement>('.hot').forEach((h) => h.addEventListener('click', () => select((h as SVGElement).dataset.region!)));
+  bindDetail(app);
+  app.querySelectorAll<HTMLElement>('.rail-item').forEach((el) =>
+    el.classList.toggle('is-on', el.dataset.region === selId));
+  const hot = app.querySelector<SVGElement>(`.hot[data-region="${selId}"]`);
+  hot?.classList.add('is-on');
   app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => route('home');
 }
 
-function open(id: string) {
-  const r = data.regions.find((x) => x.id === id);
-  if (!r) return;
-  openId = id;
+function detailMarkup(r: Region): string {
   if (r.status === 'stub') {
-    shell(`<div class="credits">
-      <button class="icon-btn" data-go="home">←</button>
+    return `<div class="sheet">
+      <div class="sheet__head">
+        <span class="badge">${t(r.draft)}</span>
+        <div class="detail__names"><div class="detail__en">${r.names[lang]}</div>
+          <div class="detail__la">${r.names.la}</div></div>
+      </div>
+      <div class="detail__body">
+        <div class="note"><span class="ico">+</span><div><b>${t(r.coming_soon)}</b><p>${t(r.draft)}</p></div></div>
+      </div></div>`;
+  }
+  const p = r.physiotherapy!;
+  const q = r.exam_question!;
+  const list = (title: string, items?: Item[]) => !items?.length ? '' :
+    `<div class="acc"><button class="acc__btn">${title}<span class="acc__chev">⌄</span></button>
+      <div class="acc__panel"><dl class="kv" style="grid-template-columns:1fr;gap:2px">
+      ${items.map((i) => `<dt style="margin-top:8px">${t(i)}</dt>${i.la ? `<dd style="margin:0 0 0 10px"><em>${i.la}</em></dd>` : ''}`).join('')}
+      </dl></div></div>`;
+  return `<div class="sheet">
+    <div class="sheet__handle"><i></i></div>
+    <div class="sheet__head">
       <span class="badge">${t(r.draft)}</span>
-      <h2>${r.names[lang]}</h2>
-      <p class="muted" style="font-style:italic">${r.names.la}</p>
-      <div class="note"><div><b>${t(r.coming_soon)}</b><p>${t(r.draft)}</p></div></div>
-    </div>`);
-  } else {
-    const p = r.physiotherapy!;
-    const list = (title: string, items?: Item[]) => !items?.length ? '' :
-      `<div class="acc is-open"><div class="acc__btn">${title}</div><div class="acc__panel"><dl class="kv" style="grid-template-columns:1fr;gap:4px 0">
-        ${items.map((i) => `<dt style="margin-top:8px">${t(i)}</dt>${i.la ? `<dd style="margin:0 0 0 10px"><em>${i.la}</em></dd>` : ''}`).join('')}</dl></div></div>`;
-    const q = r.exam_question!;
-    shell(`<div class="credits">
-      <button class="icon-btn" data-go="home">←</button>
-      <span class="badge">${t(r.draft)}</span>
-      <h2>${r.names[lang]}</h2>
-      <p class="muted" style="font-style:italic">${r.names.la}</p>
-      <div class="acc is-open"><div class="acc__btn">${lang === 'ar' ? 'ملخّص' : 'Summary'}</div>
+      <div class="detail__names">
+        <div class="detail__en">${r.names[lang]}</div>
+        <div class="detail__la">${r.names.la}</div>
+        <div class="detail__ar">${lang === 'ar' ? r.names.en : r.names.ar}</div>
+      </div>
+    </div>
+    <div class="detail__body">
+      <div class="acc is-open"><button class="acc__btn">${lang === 'ar' ? 'ملخّص' : 'Summary'}<span class="acc__chev">⌄</span></button>
         <div class="acc__panel"><p>${t(r.summary)}</p><p>${t(r.function)}</p></div></div>
       ${list(lang === 'ar' ? 'العظام' : 'Bones', r.bones)}
       ${list(lang === 'ar' ? 'العضلات' : 'Muscles', r.muscles)}
       ${list(lang === 'ar' ? 'الأعصاب' : 'Nerves', r.nerves)}
       ${list(lang === 'ar' ? 'التغذية الدموية' : 'Blood supply', r.blood_supply)}
       ${list(lang === 'ar' ? 'ملاحظات سريرية' : 'Clinical notes', r.clinical_notes)}
-      <div class="acc is-open"><div class="acc__btn">${lang === 'ar' ? 'العلاج الطبيعي' : 'Physiotherapy'}</div>
+      <div class="acc is-open"><button class="acc__btn">${lang === 'ar' ? 'العلاج الطبيعي' : 'Physiotherapy'}<span class="acc__chev">⌄</span></button>
         <div class="acc__panel">${Object.entries(p).map(([k, v]) =>
           `<div class="physio-row"><div class="k">${label(k)}</div><div class="v">${t(v)}</div></div>`).join('')}</div></div>
       <div class="quiz-q"><span class="t-label" style="color:var(--turquoise)">${lang === 'ar' ? 'سؤال امتحان' : 'Exam question'}</span>
         <p class="t-sm" style="margin:8px 0 0">${t(q.question)}</p>
         <div class="quiz-q__reveal"><span class="t-xs muted">${lang === 'ar' ? 'الإجابة مخفية' : 'Answer hidden'}</span>
-          <button class="btn btn--ghost" style="min-height:34px;padding:0 12px;font-size:12px" id="reveal">${lang === 'ar' ? 'اعرض' : 'Reveal'}</button></div>
+          <button class="btn btn--ghost" style="min-height:34px;padding:0 12px;font-size:12px" data-reveal>${lang === 'ar' ? 'اعرض' : 'Reveal'}</button></div>
         <p class="quiz-q__answer">${t(q.options[q.answer_index])} — ${t(q.explanation)}</p></div>
-    </div>`);
-    app.querySelector('#reveal')!.addEventListener('click', () => {
-      const box = app.querySelector('.quiz-q')!;
-      box.classList.toggle('is-open');
-      app.querySelector('#reveal')!.textContent = box.classList.contains('is-open')
-        ? (lang === 'ar' ? 'اخفي' : 'Hide') : (lang === 'ar' ? 'اعرض' : 'Reveal');
-    });
-  }
-  app.querySelectorAll<HTMLElement>('.acc__btn').forEach((b) =>
-    b.onclick = () => b.parentElement!.classList.toggle('is-open'));
-  app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => route('home');
+    </div></div>`;
 }
 
-function quiz() {
-  const qs = data.regions.filter((r) => r.exam_question).map((r) => ({ r, q: r.exam_question! }));
-  const round = qs.slice(0, 10);
+function bindDetail(root: ParentNode) {
+  root.querySelectorAll<HTMLElement>('.acc__btn').forEach((b) =>
+    b.onclick = () => b.parentElement!.classList.toggle('is-open'));
+  root.querySelectorAll<HTMLElement>('[data-reveal]').forEach((b) => b.onclick = () => {
+    const box = b.closest('.quiz-q')!;
+    box.classList.toggle('is-open');
+    b.textContent = box.classList.contains('is-open')
+      ? (lang === 'ar' ? 'اخفي' : 'Hide') : (lang === 'ar' ? 'اعرض' : 'Reveal');
+  });
+}
+
+function open(id: string) {
+  const r = data.regions.find((x) => x.id === id);
+  if (!r) return;
+  openId = id;
+  shell(`<div class="detail-screen" style="position:static;height:auto">
+    <div class="topbar" style="position:static">
+      <button class="icon-btn" id="back" aria-label="Back">←</button>
+      <div class="stack" style="gap:1px"><span class="topbar__title">${r.names[lang]}</span>
+        <span class="topbar__sub">${r.names.la}</span></div>
+    </div>
+    ${detailMarkup(r)}</div>`);
+  bindDetail(app);
+  app.querySelector('#back')!.addEventListener('click', () => route('study'));
+}
+
+type Q = { r: Region; text: Pair; options: Pair[]; answer: number; explain: Pair | null };
+type QuizState = { qs: Q[]; i: number; picked: number | null; answers: (number | null)[] };
+
+let quizState: QuizState | null = null;
+
+function buildRound(): Q[] {
+  const exam: Q[] = data.regions.filter((r) => r.exam_question).map((r) => {
+    const q = r.exam_question!;
+    return { r, text: q.question, options: q.options, answer: q.answer_index, explain: q.explanation };
+  });
+  const identified: Q[] = data.regions
+    .filter((r) => !r.exam_question && r.status === 'stub')
+    .slice(0, 2)
+    .map((r) => {
+      const others = data.regions.filter((x) => x.id !== r.id).slice(0, 3);
+      const pool = [r, ...others];
+      return {
+        r,
+        text: { en: 'Which region is highlighted on the body?', ar: 'أنهي منطقة مضيئة على الجسم؟' },
+        options: pool.map((x) => x.names),
+        answer: 0,
+        explain: {
+          en: `${r.names.en} — ${r.names.la}. Full content for this region is coming.`,
+          ar: `${r.names.ar} — ${r.names.la}. المحتوى الكامل للمنطقة دي جاي قريب.`,
+        },
+      };
+    });
+  return [...exam, ...identified].slice(0, 10);
+}
+
+function startQuiz() {
+  quizState = { qs: buildRound(), i: 0, picked: null, answers: [] };
+  quizQuestion();
+}
+
+function quizQuestion() {
+  const st = quizState!;
+  const item = st.qs[st.i];
+  const pos = HOTSPOTS.find((h) => h.id === item.r.id) ?? { x: 100, y: 200 };
+  const body = BODY_SVG.replace(
+    '<g class="hotspots"></g>',
+    `<g class="hotspots"><ellipse cx="${pos.x}" cy="${pos.y}" rx="26" ry="40" fill="#9BF2A0" opacity=".16"/>
+     <ellipse cx="${pos.x}" cy="${pos.y}" rx="20" ry="34" fill="none" stroke="#9BF2A0" stroke-width="1.2" stroke-dasharray="3 2.5" opacity=".9"/></g>`,
+  );
   shell(`<div class="quiz">
     <div class="topbar" style="margin:-14px -20px 0;padding:10px 20px">
-      <button class="icon-btn" data-go="home">←</button>
+      <button class="icon-btn" id="quit" aria-label="Close">✕</button>
       <div class="stack" style="gap:1px"><span class="topbar__title">${lang === 'ar' ? 'اختبار' : 'Quiz'}</span>
-        <span class="topbar__sub">${round.length} ${lang === 'ar' ? 'أسئلة' : 'questions'}</span></div>
+        <span class="topbar__sub">${st.qs.length} ${lang === 'ar' ? 'أسئلة' : 'questions'}</span></div>
+      <div class="grow"></div>
+      <span class="badge badge--muted">${st.i + 1} / ${st.qs.length}</span>
     </div>
-    <div class="stack gap-4">
-      ${round.map((item, i) => `<div class="card-flat" style="padding:14px">
-        <span class="t-label muted">${lang === 'ar' ? 'سؤال' : 'Question'} ${i + 1} · ${item.r.names[lang]}</span>
-        <p class="t-sm" style="margin:8px 0 10px">${t(item.q.question)}</p>
-        <div class="stack gap-2">${item.q.options.map((o, oi) => `
-          <button class="opt" data-answer="${oi}" data-q="${i}" style="min-height:44px;font-size:12.5px">
-            <span class="opt__k">${String.fromCharCode(65 + oi)}</span>${t(o)}</button>`).join('')}</div>
-      </div>`).join('')}
+    <div class="quiz__head">
+      <div class="progress grow"><i style="width:${Math.round(((st.i + 1) / st.qs.length) * 100)}%"></i></div>
+    </div>
+    <div class="quiz__stage"><div class="body-wrap">${body}</div></div>
+    <p class="quiz__q">${t(item.text)}</p>
+    <div class="opts">
+      ${item.options.map((o, oi) => {
+        let cls = 'opt';
+        if (st.picked !== null) {
+          if (oi === item.answer) cls += ' is-correct';
+          else if (oi === st.picked) cls += ' is-wrong';
+        }
+        return `<button class="${cls}" data-pick="${oi}"><span class="opt__k">${String.fromCharCode(65 + oi)}</span>${t(o)}</button>`;
+      }).join('')}
+    </div>
+    ${st.picked !== null && item.explain ? `<div class="note"><span class="ico">i</span><div><b>${t(item.options[item.answer])}</b><p>${t(item.explain)}</p></div></div>` : ''}
+    <div class="row" style="gap:10px">
+      ${st.picked === null
+        ? `<button class="btn grow" id="skip">${lang === 'ar' ? 'تخطّي' : 'Skip'}</button>
+           <button class="btn btn--primary grow" id="check" disabled style="opacity:.45">${lang === 'ar' ? 'تحقق' : 'Check answer'}</button>`
+        : `<button class="btn btn--primary btn--block" id="next">${st.i + 1 === st.qs.length ? (lang === 'ar' ? 'النتيجة' : 'See result') : (lang === 'ar' ? 'التالي' : 'Next question')}</button>`}
     </div>
   </div>`);
-  app.querySelectorAll<HTMLButtonElement>('[data-answer]').forEach((b) => b.onclick = () => {
-    const i = Number(b.dataset.q);
-    const correct = round[i].q.answer_index === Number(b.dataset.answer);
-    b.classList.add(correct ? 'is-correct' : 'is-wrong');
+
+  app.querySelector('#quit')!.addEventListener('click', () => { quizState = null; route('home'); });
+  const check = app.querySelector<HTMLButtonElement>('#check');
+  app.querySelectorAll<HTMLButtonElement>('[data-pick]').forEach((b) => b.onclick = () => {
+    st.picked = Number(b.dataset.pick);
+    quizQuestion();
   });
-  app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => route('home');
+  if (check) check.onclick = () => { if (st.picked === null) st.picked = -1; quizQuestion(); };
+  const skip = app.querySelector<HTMLButtonElement>('#skip');
+  if (skip) skip.onclick = () => { st.answers.push(null); next(); };
+  const nextBtn = app.querySelector<HTMLButtonElement>('#next');
+  if (nextBtn) nextBtn.onclick = () => { st.answers.push(st.picked); next(); };
+}
+
+function next() {
+  const st = quizState!;
+  st.picked = null;
+  st.i += 1;
+  if (st.i >= st.qs.length) quizResult();
+  else quizQuestion();
+}
+
+function quizResult() {
+  const st = quizState!;
+  const correct = st.answers.filter((a, i) => a !== null && a === st.qs[i].answer).length;
+  const total = st.qs.length;
+  const pct = Math.round((correct / total) * 100);
+  const dash = 402;
+  shell(`<div class="quiz">
+    <div class="topbar" style="margin:-14px -20px 0;padding:10px 20px">
+      <button class="icon-btn" id="quit">✕</button>
+      <div class="stack" style="gap:1px"><span class="topbar__title">${lang === 'ar' ? 'خلصت' : 'Session complete'}</span>
+        <span class="topbar__sub">${total} ${lang === 'ar' ? 'أسئلة' : 'questions'}</span></div>
+    </div>
+    <div class="score-row">
+      <div class="score">
+        <div class="ring">
+          <svg width="150" height="150" viewBox="0 0 150 150">
+            <circle cx="75" cy="75" r="64" stroke="#161B1D" stroke-width="10" fill="none"/>
+            <circle cx="75" cy="75" r="64" stroke="url(#rg)" stroke-width="10" fill="none" stroke-linecap="round"
+              stroke-dasharray="${dash}" stroke-dashoffset="${dash - (dash * pct) / 100}"/>
+            <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2ED9C3"/><stop offset="1" stop-color="#9BF2A0"/></linearGradient></defs>
+          </svg>
+          <div class="ring__val"><div><b class="grad-text">${correct}</b><span>${lang === 'ar' ? 'من' : 'of'} ${total}</span></div></div>
+        </div>
+        <div class="stack" style="align-items:center;gap:2px;margin-top:10px">
+          <span class="t-h3">${pct >= 80 ? (lang === 'ar' ? 'ممتاز' : 'Strong pass') : pct >= 50 ? (lang === 'ar' ? 'كويس' : 'Pass') : (lang === 'ar' ? 'محتاج مراجعة' : 'Needs review')}</span>
+          <span class="t-xs muted">${pct}%</span>
+        </div>
+      </div>
+      <div class="stack gap-4">
+        <div class="stat-grid">
+          <div class="stat"><b>${correct}</b><span>${lang === 'ar' ? 'صح' : 'Correct'}</span></div>
+          <div class="stat"><b>${total - correct}</b><span>${lang === 'ar' ? 'غلط' : 'Missed'}</span></div>
+          <div class="stat"><b>${pct}%</b><span>${lang === 'ar' ? 'النسبة' : 'Score'}</span></div>
+        </div>
+        <div class="stack gap-2"><span class="t-label" style="color:#7C8B8E">${lang === 'ar' ? 'مراجعة' : 'Review'}</span>
+          <div class="review">
+            ${st.qs.map((item, i) => {
+              const ok = st.answers[i] !== null && st.answers[i] === item.answer;
+              return `<div class="rev"><span class="rev__ico ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✕'}</span>
+                <span class="stack grow" style="gap:0"><span class="rev__t">${item.r.names[lang]}</span>
+                <span class="rev__s">${t(item.options[item.answer])}</span></span></div>`;
+            }).join('')}
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row" style="gap:10px">
+      <button class="btn grow" id="quit2">${lang === 'ar' ? 'رجوع' : 'Done'}</button>
+      <button class="btn btn--primary grow" id="again">${lang === 'ar' ? 'جرّب تاني' : 'Retry'}</button>
+    </div>
+  </div>`);
+  app.querySelector('#quit')!.addEventListener('click', () => route('home'));
+  app.querySelector('#quit2')!.addEventListener('click', () => route('home'));
+  app.querySelector('#again')!.addEventListener('click', () => startQuiz());
 }
 
 function camera() {
@@ -294,7 +462,7 @@ function setLang(l: Lang) {
 function route(to: string) {
   if (to === 'home') { openId = null; home(); }
   else if (to === 'study') study();
-  else if (to === 'quiz') quiz();
+  else if (to === 'quiz') startQuiz();
   else if (to === 'camera') camera();
   else if (to === 'detail' && openId) open(openId);
 }
