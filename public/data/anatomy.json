@@ -1,0 +1,1471 @@
+{
+  "meta": {
+    "name": "Anatomy Lab",
+    "version": "1.0.0",
+    "generated": "2026-12-30",
+    "schema": "anatomy-lab/regions@1",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "region_count": 16,
+    "full_regions": [
+      "hand",
+      "skull_face",
+      "shoulder",
+      "elbow",
+      "knee",
+      "chest",
+      "spine",
+      "foot"
+    ],
+    "stub_regions": [
+      "neck",
+      "abdomen",
+      "pelvis_hip",
+      "arm",
+      "forearm_wrist",
+      "thigh",
+      "leg",
+      "ankle"
+    ],
+    "draft": {
+      "en": "Draft, awaiting medical review",
+      "ar": "مسودة، في انتظار المراجعة الطبية"
+    },
+    "disclaimer": {
+      "en": "For study only. Not for diagnosis or treatment.",
+      "ar": "للمذاكرة فقط. مش للتشخيص أو العلاج."
+    },
+    "terminology": {
+      "en": "Names follow Terminologia Anatomica; English uses British spelling.",
+      "ar": "الأسماء على أساس المصطلحات التشريحية الدولية، والإنجليزي بالهجاء البريطاني."
+    },
+    "content_review": {
+      "en": "Every region is a draft written for this app and has not been checked by a clinician. Replace with a reviewed source before release.",
+      "ar": "كل منطقة مسودة مكتوبة للتطبيق ده ولسه ماتراجعتش من طبيب. لازم تتبدّل بمصدر مراجَع قبل الإصدار."
+    }
+  },
+  "regions": [
+    {
+      "id": "hand",
+      "status": "full",
+      "order": 1,
+      "names": {
+        "en": "Hand",
+        "ar": "الكف",
+        "la": "Manus"
+      },
+      "summary": {
+        "en": "The hand is the distal part of the upper limb, from the wrist joint to the fingertips. It carries 27 bones and the densest concentration of nerve endings in the body, which is what makes grip, pinch and fine manipulation possible.",
+        "ar": "الكف هو الجزء البعيد من الطرف العلوي، من مفصل الرسغ لحد أطراف الصوابع. فيه ٢٧ عظمة وأكثف تركيز لنهايات الأعصاب في الجسم، وده اللي بيخلّي القبضة والقرصة والحركات الدقيقة ممكنة."
+      },
+      "function": {
+        "en": "Positions the palm and digits for grasp, pinch and release. The thumb's opposition to the fingers gives the power grip; the intrinsic muscles fine-tune the force of each finger so the hand can hold an egg and a hammer with the same joints.",
+        "ar": "بتحدّد وضع الكف والصوابع للقبض والقرص والفتح. تقابل الإبهام للصوابع هو اللي بيدي القبضة القوية، والعضلات الداخلية بتضبط قوة كل صبع، فالكف يقدر يشيل بيضة ومطرقة بنفس المفاصل."
+      },
+      "bones": [
+        {
+          "en": "Carpals (8): scaphoid, lunate, triquetrum, pisiform, trapezium, trapezoid, capitate, hamate",
+          "ar": "عظام الرسغ (٨): الزورقي، الهلالي، ثلاثي الزوايا، الحمصي، شبه المنحرف الكبير، شبه المنحرف الصغير، الرأسي، الملقاطي"
+        },
+        {
+          "en": "Metacarpals I–V, the first being the shortest and most mobile",
+          "ar": "عظام المشط من الأول للخامس، وأولهم أقصرهم وأكترهم حركة"
+        },
+        {
+          "en": "Phalanges (14): three for each finger, two for the thumb",
+          "ar": "السلاميات (١٤): تلاتة لكل صبع واتنين للإبهام"
+        },
+        {
+          "en": "Joints: radiocarpal, midcarpal, carpometacarpal, metacarpophalangeal and interphalangeal",
+          "ar": "المفاصل: الكعبري الرسغي، الرسغي الأوسط، الرسغي المشطي، المشطي السلامي، والسلاميات"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Thenar muscles: abductor pollicis brevis, flexor pollicis brevis, opponens pollicis",
+          "ar": "عضلات الرانفة: قابضة الإبهام القصيرة، مبعدة الإبهام القصيرة، مقابلة الإبهام",
+          "la": "Musculus abductor pollicis brevis, musculus flexor pollicis brevis, musculus opponens pollicis"
+        },
+        {
+          "en": "Hypothenar muscles: abductor digiti minimi, flexor digiti minimi brevis, opponens digiti minimi",
+          "ar": "عضلات الضرة: مبعدة الخنصر، قابضة الخنصر القصيرة، مقابلة الخنصر",
+          "la": "Musculus abductor digiti minimi, musculus flexor digiti minimi brevis, musculus opponens digiti minimi"
+        },
+        {
+          "en": "Lumbricals (4) and interossei (4 dorsal, 3 palmar)",
+          "ar": "العضلات الدودية (٤) وبين العظمية (٤ ظهرية و٣ راحية)",
+          "la": "Musculi lumbricales, musculi interossei dorsales et palmares"
+        },
+        {
+          "en": "Adductor pollicis; long flexors and extensors arrive from the forearm",
+          "ar": "مقربة الإبهام؛ والقابضات والباسطات الطويلة بتيجي من الساعد",
+          "la": "Musculus adductor pollicis"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Median nerve: thenar muscles, lumbricals 1–2, palmar skin of the thumb, index, middle and half the ring finger",
+          "ar": "العصب المتوسط: عضلات الرانفة، الدودية ١ و٢، وجلد الإبهام والسبابة والوسطى ونص البنصر",
+          "la": "Nervus medianus"
+        },
+        {
+          "en": "Ulnar nerve: hypothenar muscles, all interossei, lumbricals 3–4, little finger sensation",
+          "ar": "العصب الزندي: عضلات الضرة، كل بين العظمية، الدودية ٣ و٤، وإحساس الخنصر",
+          "la": "Nervus ulnaris"
+        },
+        {
+          "en": "Radial nerve (superficial branch): dorsal skin of the radial side",
+          "ar": "العصب الكعبري (الفرع السطحي): جلد الظهر من الناحية الكعبرية",
+          "la": "Ramus superficialis nervi radialis"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Superficial palmar arch, formed mainly by the ulnar artery",
+          "ar": "القوس الراحية السطحية، ومعظمها من الشريان الزندي"
+        },
+        {
+          "en": "Deep palmar arch, formed mainly by the radial artery",
+          "ar": "القوس الراحية العميقة، ومعظمها من الشريان الكعبري"
+        },
+        {
+          "en": "Digital arteries running on the sides of each finger",
+          "ar": "الشرايين الإصبعية على جانبي كل صبع"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Carpal tunnel syndrome: median nerve compression under the flexor retinaculum, with night pain and thenar wasting.",
+          "ar": "متلازمة النفق الرسغي: انضغاط العصب المتوسط تحت الشبكة القابضة، بألم ليلي وضمور في الرانفة."
+        },
+        {
+          "en": "Scaphoid fracture: pain in the anatomical snuffbox, with a real risk of avascular necrosis because the blood supply enters distally.",
+          "ar": "كسر الزورقي: ألم في التبغية التشريحية، وفيه خطر حقيقي للتنخّر اللاوعائي لأن الدم بيدخل من الطرف البعيد."
+        },
+        {
+          "en": "Ulnar nerve lesion gives a claw hand, with loss of the interossei and wasting of the hypothenar eminence.",
+          "ar": "إصابة العصب الزندي بتعمل يد مخلبية، بفقدان بين العظمية وضمور الضرة."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Wrist and finger flexion, extension, abduction, adduction, thumb opposition and circumduction.",
+          "ar": "ثني ومد الرسغ والصوابع، البعد والتقريب، تقابل الإبهام والدوران المخروطي."
+        },
+        "muscle_action": {
+          "en": "The intrinsic muscles balance the long flexors and extensors at the metacarpophalangeal and interphalangeal joints; the first dorsal interosseous abducts the index finger.",
+          "ar": "العضلات الداخلية بتوازن القابضات والباسطات الطويلة عند مفاصل المشط والسلاميات؛ وأول عضلة بين عظمية ظهرية بتبعد السبابة."
+        },
+        "origin_insertion": {
+          "en": "First dorsal interosseous — origin: adjacent sides of the first and second metacarpals; insertion: base of the proximal phalanx of the index and its extensor expansion.",
+          "ar": "أول عضلة بين عظمية ظهرية — المنشأ: الجانبان المتجاوران لأول وثاني عظم مشط؛ المرتكز: قاعدة السلامية القريبة للسبابة وتوسّعها الباسط."
+        },
+        "common_injury": {
+          "en": "Scaphoid fracture after a fall on the outstretched hand; de Quervain tenosynovitis at the first dorsal compartment.",
+          "ar": "كسر الزورقي بعد السقوط على اليد الممدودة؛ والتهاب غمد وتر دي كيرفان في الحيز الظهري الأول."
+        },
+        "rehab_note": {
+          "en": "Start with tendon gliding and isometric grip, then progress to resisted pinch; splint the thumb in de Quervain before loading it.",
+          "ar": "ابدأ بتمرينات انزلاق الأوتار والقبضة الثابتة، وبعدها القرصة بمقاومة؛ وثبّت الإبهام في دي كيرفان قبل التحميل."
+        },
+        "palpation_point": {
+          "en": "The anatomical snuffbox between the extensor pollicis longus and brevis tendons, just distal to the radial styloid.",
+          "ar": "التبغية التشريحية بين وتري الباسطة الطويلة والقصيرة للإبهام، تحت الناتئ الإبرائي الكعبري بشوية."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A patient cannot oppose the thumb and reports numbness over the palmar surface of the index and middle fingers. Which nerve is compressed, and where?",
+          "ar": "مريض مش قادر يقابل الإبهام وعنده تنميل في الوش الراحي للسبابة والوسطى. أنهي عصب منضغط، وفين؟"
+        },
+        "options": [
+          {
+            "en": "Median nerve in the carpal tunnel",
+            "ar": "العصب المتوسط في النفق الرسغي"
+          },
+          {
+            "en": "Ulnar nerve at the cubital tunnel",
+            "ar": "العصب الزندي في النفق المرفقي"
+          },
+          {
+            "en": "Radial nerve in the spiral groove",
+            "ar": "العصب الكعبري في الأخدود الحلزوني"
+          },
+          {
+            "en": "Anterior interosseous nerve in the forearm",
+            "ar": "العصب بين العظمي الأمامي في الساعد"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "Opposition of the thumb depends on the thenar muscles (abductor pollicis brevis, opponens pollicis) and the sensory loss matches the median nerve territory. The ulnar nerve spares the thenar eminence; the radial nerve is dorsal and motor to the extensors.",
+          "ar": "تقابل الإبهام بيعتمد على عضلات الرانفة (مبعدة الإبهام القصيرة ومقابلة الإبهام)، وفقدان الإحساس مطابق لمنطقة العصب المتوسط. العصب الزندي مابيأثرش على الرانفة، والكعبري ظهري وحركي للباسطات."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 7
+    },
+    {
+      "id": "skull_face",
+      "status": "full",
+      "order": 2,
+      "names": {
+        "en": "Skull and face",
+        "ar": "الجمجمة والوش",
+        "la": "Cranium et facies"
+      },
+      "summary": {
+        "en": "The skull is 22 bones joined by sutures, split into the neurocranium that encloses the brain and the viscerocranium that builds the face. Only the mandible moves, at the temporomandibular joint.",
+        "ar": "الجمجمة ٢٢ عظمة متوصلة بالدرزات، بتنقسم لقحف عصبي بيحتوي المخ وقحف حشوي بيبني الوش. العظمة الوحيدة اللي بتتحرك هي الفك السفلي عند مفصل الفك الصدغي."
+      },
+      "function": {
+        "en": "Protects the brain, orbits, and special sense organs; forms the airway and the entrance to the digestive tract; and carries the attachment of the muscles of mastication and facial expression.",
+        "ar": "بتحمي المخ والحجاج وأعضاء الحس الخاصة، وبتشكّل مجرى الهوا ومدخل الجهاز الهضمي، وبتدي مرتكز لعضلات المضغ وتعبيرات الوش."
+      },
+      "bones": [
+        {
+          "en": "Neurocranium: frontal, two parietals, two temporals, occipital, sphenoid, ethmoid",
+          "ar": "القحف العصبي: الجبهي، الجداريان، الصدغيان، القذالي، الوتدي، الغربالي"
+        },
+        {
+          "en": "Viscerocranium: maxilla, two zygomatics, nasal bones, lacrimals, palatines, inferior nasal conchae, vomer, mandible",
+          "ar": "القحف الحشوي: الفك العلوي، الوجنتان، عظام الأنف، الدمعيان، الحنكيان، القرنيات الأنفية السفلية، الميكعة، الفك السفلي"
+        },
+        {
+          "en": "Sutures: coronal, sagittal, lambdoid and squamous",
+          "ar": "الدرزات: الإكليلي، السهمي، اللامي، والحرشفي"
+        },
+        {
+          "en": "Joints: temporomandibular, atlanto-occipital; the rest are synarthroses",
+          "ar": "المفاصل: الفك الصدغي، والقذالي الأطلسي؛ والباقي مفاصل ليفية ثابتة"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Muscles of mastication: masseter, temporalis, medial and lateral pterygoids",
+          "ar": "عضلات المضغ: الماضغة، الصدغية، الجناحية الإنسية والوحشية",
+          "la": "Musculus masseter, musculus temporalis, musculi pterygoidei"
+        },
+        {
+          "en": "Facial expression: orbicularis oculi, orbicularis oris, buccinator, frontalis, zygomaticus major",
+          "ar": "عضلات تعبير الوش: الدويرية العينية، الدويرية الفموية، المبوقة، الجبهية، الوجنية الكبرى",
+          "la": "Musculus orbicularis oculi, musculus orbicularis oris, musculus buccinator"
+        },
+        {
+          "en": "Suprahyoid and infrahyoid muscles position the mandible and larynx",
+          "ar": "العضلات فوق اللامية وتحت اللامية بتحدد وضع الفك السفلي والحنجرة",
+          "la": "Musculi suprahyoidei et infrahyoidei"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Trigeminal nerve (CN V): ophthalmic, maxillary and mandibular divisions supply the face and the muscles of mastication",
+          "ar": "العصب الثلاثي التوائم (الخامس): فروعه العيني والفكي العلوي والفكي السفلي بتغذي الوش وعضلات المضغ",
+          "la": "Nervus trigeminus"
+        },
+        {
+          "en": "Facial nerve (CN VII): muscles of facial expression and taste to the anterior two-thirds of the tongue",
+          "ar": "العصب الوجهي (السابع): عضلات تعبير الوش وحاسة التذوق للثلثين الأماميين من اللسان",
+          "la": "Nervus facialis"
+        },
+        {
+          "en": "Optic (II), oculomotor (III), trochlear (IV) and abducens (VI) control the orbit",
+          "ar": "البصري (الثاني)، المحرك للعين (الثالث)، البكري (الرابع)، والمبعد (السادس) بيتحكموا في الحجاج",
+          "la": "Nervi craniales II, III, IV, VI"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "External carotid artery via the facial, maxillary and superficial temporal branches",
+          "ar": "الشريان السباتي الظاهر عن طريق الفروع الوجهي والفكي العلوي والصدغي السطحي"
+        },
+        {
+          "en": "Internal carotid and ophthalmic arteries for the orbit and anterior cranial fossa",
+          "ar": "الشريان السباتي الباطن والشريان العيني للحجاج والحفرة القحفية الأمامية"
+        },
+        {
+          "en": "Middle meningeal artery, the classic source of an extradural haematoma",
+          "ar": "الشريان السحائي الأوسط، وهو المصدر الكلاسيكي للورم الدموي فوق الجافية"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Extradural haematoma after a temporal blow: lucid interval, then deterioration, with a biconvex collection on CT from the middle meningeal artery.",
+          "ar": "ورم دموي فوق الجافية بعد ضربة على الصدغ: فترة صفاء ثم تدهور، وبصورة مقطعية تجمّع محدّب من الشريان السحائي الأوسط."
+        },
+        {
+          "en": "Bell's palsy is a lower motor neuron facial nerve lesion: the whole side of the face is weak, including the forehead.",
+          "ar": "شلل بيل إصابة عصب وجهي من العصبون المحرك السفلي: نص الوش كله ضعيف بما فيه الجبهة."
+        },
+        {
+          "en": "A mandibular fracture typically follows a blow to the chin and shows malocclusion and a step in the dental arch.",
+          "ar": "كسر الفك السفلي بيجي عادة بعد ضربة على الذقن، وبيبان في سوء الإطباق وعدم انتظام قوس الأسنان."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Depression, elevation, protrusion, retrusion and lateral excursion of the mandible.",
+          "ar": "فتح وإغلاق الفك، والتقدم والتأخر والحركة الجانبية للفك السفلي."
+        },
+        "muscle_action": {
+          "en": "Masseter and medial pterygoid elevate the mandible; lateral pterygoid protrudes and opens it; temporalis retracts and elevates.",
+          "ar": "الماضغة والجناحية الإنسية بترفع الفك السفلي، والوحشية بتقدّمه وتفتحه، والصدغية بترجعه وترفعه."
+        },
+        "origin_insertion": {
+          "en": "Masseter — origin: zygomatic arch; insertion: lateral surface of the ramus and angle of the mandible.",
+          "ar": "الماضغة — المنشأ: القوس الوجني؛ المرتكز: السطح الوحشي لصاعد الفك وزاويته."
+        },
+        "common_injury": {
+          "en": "Temporomandibular dysfunction with clicking and limited opening; masseter hypertrophy from clenching.",
+          "ar": "خلل مفصل الفك الصدغي بالطقطقة ومحدودية الفتح؛ وتضخّم الماضغة من الجزّ على الأسنان."
+        },
+        "rehab_note": {
+          "en": "Teach resting tongue posture and controlled opening within a pain-free range before adding resistance; avoid aggressive stretching in an acute joint.",
+          "ar": "علّم المريض وضع اللسان في الراحة والفتح المتحكم فيه في مدى بلا ألم قبل إضافة مقاومة، وتجنّب الشد العنيف في المفصل الحاد."
+        },
+        "palpation_point": {
+          "en": "The temporomandibular joint just anterior to the tragus, felt moving as the patient opens and closes.",
+          "ar": "مفصل الفك الصدغي أمام صيوان الأذن بشوية، بيتحسّ وهو بيتحرك مع فتح وإغلاق الفك."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A patient cannot close the left eye, the left corner of the mouth droops, and the left forehead cannot wrinkle. Which nerve is affected?",
+          "ar": "مريض مش قادر يقفل عينه الشمال، وزاوية بقه الشمال سايبة، ومش قادر يعمل تجاعيد في جبهته الشمال. أنهي عصب متأثر؟"
+        },
+        "options": [
+          {
+            "en": "Left facial nerve (CN VII), lower motor neuron lesion",
+            "ar": "العصب الوجهي الأيسر (السابع)، إصابة عصبون محرك سفلي"
+          },
+          {
+            "en": "Left trigeminal nerve, mandibular division",
+            "ar": "العصب الثلاثي التوائم الأيسر، الفرع الفكي السفلي"
+          },
+          {
+            "en": "Right facial nerve, upper motor neuron lesion",
+            "ar": "العصب الوجهي الأيمن، إصابة عصبون محرك علوي"
+          },
+          {
+            "en": "Left oculomotor nerve",
+            "ar": "العصب المحرك للعين الأيسر"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "Forehead wrinkling is the discriminator. A lower motor neuron facial lesion paralyses the whole side, forehead included; an upper motor neuron lesion spares the forehead because it has bilateral cortical supply. The trigeminal nerve is sensory to the face and motor to the muscles of mastication.",
+          "ar": "تجاعيد الجبهة هي الفيصل. إصابة العصبون المحرك السفلي بتشلّل نص الوش كله بما فيه الجبهة، أما إصابة العصبون العلوي بتسيب الجبهة لأن تغذيتها القشرية من الناحيتين. العصب الثلاثي حسي للوش وحركي لعضلات المضغ."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 1
+    },
+    {
+      "id": "shoulder",
+      "status": "full",
+      "order": 3,
+      "names": {
+        "en": "Shoulder",
+        "ar": "الكتف",
+        "la": "Regio deltoidea"
+      },
+      "summary": {
+        "en": "The shoulder links the upper limb to the axial skeleton through the glenohumeral joint, the most mobile joint in the body and the least stable. Stability comes from the labrum, the capsule and the rotator cuff rather than from the shape of the bones.",
+        "ar": "الكتف بيوصّل الطرف العلوي بالهيكل المحوري عن طريق مفصل الكتف، وهو أكتر مفصل في الجسم حركة وأقلهم ثباتًا. الثبات جاي من الشفة الحقّية والمحفظة والكُمّ المدوّر، مش من شكل العظام."
+      },
+      "function": {
+        "en": "Positions the hand in space. The deltoid abducts the arm from 15 to 90 degrees, the supraspinatus starts the first 15 degrees, and the cuff compresses the humeral head into the glenoid during every elevation.",
+        "ar": "بيحدّد وضع اليد في الفراغ. العضلة الدالية بترفع الذراع من ١٥ لـ ٩٠ درجة، وفوق الشوكة بتبدأ أول ١٥ درجة، والكُمّ المدوّر بيضغط رأس العضد جوه التجويف في كل رفعة."
+      },
+      "bones": [
+        {
+          "en": "Clavicle: the lateral third, the only bony strut between the limb and the axial skeleton",
+          "ar": "الترقوة: الثلث الوحشي، وهي الرابط العظمي الوحيد بين الطرف والهيكل المحوري"
+        },
+        {
+          "en": "Scapula: acromion, coracoid process, glenoid fossa, spine of the scapula",
+          "ar": "لوح الكتف: الأخرم، الناتئ الغرابي، التجويف الحقّي، شوكة الكتف"
+        },
+        {
+          "en": "Humerus: head, anatomical and surgical neck, greater and lesser tubercles",
+          "ar": "العضد: الرأس، العنق التشريحي والجراحي، الحدبتان الكبرى والصغرى"
+        },
+        {
+          "en": "Joints: glenohumeral, acromioclavicular, sternoclavicular and scapulothoracic",
+          "ar": "المفاصل: الكتف، الأخرمي الترقوي، القصّي الترقوي، والكتفي الصدري"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Deltoid: anterior, lateral and posterior heads; abduction 15–90 degrees",
+          "ar": "الدالية: رؤوس أمامية ووحشية وخلفية؛ الرفع من ١٥ لـ ٩٠ درجة",
+          "la": "Musculus deltoideus"
+        },
+        {
+          "en": "Supraspinatus initiates abduction; infraspinatus and teres minor rotate externally",
+          "ar": "فوق الشوكة بتبدأ الرفع؛ وتحت الشوكة والمدورة الصغرى بيدوّروا لبرّه",
+          "la": "Musculus supraspinatus, musculus infraspinatus, musculus teres minor"
+        },
+        {
+          "en": "Subscapularis rotates internally and resists anterior translation",
+          "ar": "تحت الكتف بتدوّر لداخل وبتقاوم الانزلاق الأمامي",
+          "la": "Musculus subscapularis"
+        },
+        {
+          "en": "Trapezius and serratus anterior rotate the scapula upward during elevation",
+          "ar": "شبه المنحرفة والمنشارية الأمامية بيدوّروا لوح الكتف لفوق أثناء الرفع",
+          "la": "Musculus trapezius, musculus serratus anterior"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Axillary nerve (C5–C6): deltoid, teres minor, skin over the lower deltoid",
+          "ar": "العصب الإبطي (٥–٦ عنقي): الدالية والمدورة الصغرى وجلد الثلث السفلي للدالية",
+          "la": "Nervus axillaris"
+        },
+        {
+          "en": "Suprascapular nerve (C5–C6): supraspinatus and infraspinatus",
+          "ar": "العصب فوق الكتف (٥–٦ عنقي): فوق وتحت الشوكة",
+          "la": "Nervus suprascapularis"
+        },
+        {
+          "en": "Musculocutaneous nerve (C5–C7) supplies the anterior compartment of the arm",
+          "ar": "العصب العضلي الجلدي (٥–٧ عنقي) بيغذي الحيز الأمامي للذراع",
+          "la": "Nervus musculocutaneus"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Posterior circumflex humeral artery, which travels with the axillary nerve through the quadrangular space",
+          "ar": "الشريان العضدي الخلفي المحيط، وبيتحرك مع العصب الإبطي في الفراغ الرباعي"
+        },
+        {
+          "en": "Suprascapular artery and the acromial branch of the thoracoacromial trunk",
+          "ar": "شريان فوق الكتف والفرع الأخرمي من الجذع الصدري الأخرمي"
+        },
+        {
+          "en": "The surgical neck is the watershed zone for the humeral head",
+          "ar": "العنق الجراحي هو منطقة التلاقي الدموي لرأس العضد"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Surgical neck fracture threatens the axillary nerve: deltoid wasting and a patch of numbness over the deltoid.",
+          "ar": "كسر العنق الجراحي بيهدّد العصب الإبطي: ضمور الدالية وفقدان إحساس في رقعة فوقها."
+        },
+        {
+          "en": "A painful arc between 60 and 120 degrees of abduction points to subacromial impingement.",
+          "ar": "ألم بين ٦٠ و١٢٠ درجة في الرفع يدل على انحشار تحت الأخرم."
+        },
+        {
+          "en": "Adhesive capsulitis gives a capsular pattern in which external rotation is the most limited movement.",
+          "ar": "الكتف المتجمّد بيدي نمط محفظي، والدوران الخارجي هو أكتر حركة محدودة فيه."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Abduction, flexion, extension, internal and external rotation.",
+          "ar": "الرفع، الثني، المد، والدوران الداخلي والخارجي."
+        },
+        "muscle_action": {
+          "en": "The deltoid abducts from 15 to 90 degrees; its anterior head flexes and internally rotates, its posterior head extends and externally rotates.",
+          "ar": "الدالية بترفع من ١٥ لـ ٩٠ درجة، ورأسها الأمامي بيثني ويدوّر لداخل، والخلفي بيمدّ ويدوّر لبرّه."
+        },
+        "origin_insertion": {
+          "en": "Deltoid — origin: lateral third of the clavicle, acromion and spine of the scapula; insertion: deltoid tuberosity of the humerus.",
+          "ar": "الدالية — المنشأ: الثلث الوحشي للترقوة والأخرم وشوكة الكتف؛ المرتكز: الحدبة الدالية في العضد."
+        },
+        "common_injury": {
+          "en": "Rotator cuff tear, acromioclavicular sprain, subacromial impingement.",
+          "ar": "تمزّق الكُمّ المدوّر، التواء المفصل الأخرمي الترقوي، الانحشار تحت الأخرم."
+        },
+        "rehab_note": {
+          "en": "Begin with isometric abduction at 0 degrees, then active-assisted range below 90 degrees; do not load overhead until the arc is pain-free.",
+          "ar": "ابدأ بالانقباض الثابت عند ٠ درجة، وبعدها حركة مساعدة تحت ٩٠ درجة؛ ومتحمّلش فوق الرأس قبل ما قوس الحركة يبقى بلا ألم."
+        },
+        "palpation_point": {
+          "en": "Two finger-widths below the acromion with the arm in slight abduction; the anterior fibres sit on the front of the cap.",
+          "ar": "عرض إصبعين تحت الأخرم والذراع مرفوعة شوية؛ والألياف الأمامية على وش الكاب."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "After a fracture through the surgical neck of the humerus the patient cannot abduct the arm and has numbness over the deltoid. Which nerve is injured?",
+          "ar": "بعد كسر في العنق الجراحي للعضد، المريض مش قادر يرفع ذراعه وعنده تنميل فوق الدالية. أنهي عصب اتأذّى؟"
+        },
+        "options": [
+          {
+            "en": "Axillary nerve",
+            "ar": "العصب الإبطي"
+          },
+          {
+            "en": "Radial nerve",
+            "ar": "العصب الكعبري"
+          },
+          {
+            "en": "Suprascapular nerve",
+            "ar": "العصب فوق الكتف"
+          },
+          {
+            "en": "Long thoracic nerve",
+            "ar": "العصب الصدري الطويل"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "The axillary nerve passes through the quadrangular space against the surgical neck and supplies the deltoid and teres minor, plus the skin over the lower deltoid. The radial nerve would drop wrist extension; the long thoracic nerve would wing the scapula.",
+          "ar": "العصب الإبطي بيمرّ في الفراغ الرباعي ملاصق للعنق الجراحي وبيغذي الدالية والمدورة الصغرى وجلد الثلث السفلي. الكعبري بيسقّط بسط الرسغ، والصدري الطويل بيعمل تبريز لوح الكتف."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 3
+    },
+    {
+      "id": "elbow",
+      "status": "full",
+      "order": 4,
+      "names": {
+        "en": "Elbow",
+        "ar": "المرفق",
+        "la": "Regio cubiti"
+      },
+      "summary": {
+        "en": "The elbow is a compound joint between the humerus, radius and ulna that allows flexion, extension, pronation and supination. It trades the shoulder's mobility for stability and transmits force from the hand to the trunk.",
+        "ar": "المرفق مفصل مركّب بين العضد والكعبرة والزند، بيسمح بالثني والمد والكبّ والبسط. بيقايض حركة الكتف بالثبات، وبيوصّل القوة من اليد للجذع."
+      },
+      "function": {
+        "en": "Shortens and lengthens the upper limb and sets the rotation of the forearm so the hand can be placed palm up or palm down. The biceps and brachialis flex; the triceps extends.",
+        "ar": "بيقصر ويطوّل الطرف العلوي، وبيحدّد دوران الساعد عشان الكف يبقى لأعلى أو لتحت. ذات الرأسين والعضدية بيثنوا، والثلاثية الرؤوس بتمدّ."
+      },
+      "bones": [
+        {
+          "en": "Humerus: trochlea, capitulum, medial and lateral epicondyles, olecranon fossa",
+          "ar": "العضد: البكرة، الرضفة، اللقيمتان الإنسية والوحشية، الحفرة الزجية"
+        },
+        {
+          "en": "Radius: head, neck, radial tuberosity, styloid process",
+          "ar": "الكعبرة: الرأس، العنق، الحدبة الكعبرية، الناتئ الإبرائي"
+        },
+        {
+          "en": "Ulna: olecranon, coronoid process, trochlear notch",
+          "ar": "الزند: الزج، الناتئ الإكليلي، الثلمة البكرية"
+        },
+        {
+          "en": "Joints: humeroulnar, humeroradial and proximal radioulnar, all in one capsule",
+          "ar": "المفاصل: العضدي الزندي، العضدي الكعبري، والكعبري الزندي القريب، وكلهم في محفظة واحدة"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Flexors: biceps brachii, brachialis, brachioradialis",
+          "ar": "القابضات: ذات الرأسين العضدية، العضدية، الكعبرية العضدية",
+          "la": "Musculus biceps brachii, musculus brachialis, musculus brachioradialis"
+        },
+        {
+          "en": "Extensor: triceps brachii, with anconeus assisting",
+          "ar": "الباسطة: الثلاثية الرؤوس العضدية، بمساعدة المرفقية",
+          "la": "Musculus triceps brachii, musculus anconeus"
+        },
+        {
+          "en": "Rotators: supinator and biceps supinate; pronator teres and pronator quadratus pronate",
+          "ar": "المدوّرات: الباسطة وبأسي ذات الرأسين بيلفّوا لبرّه؛ والمدوّرة المستديرة والمربعة بيلفّوا لداخل",
+          "la": "Musculus supinator, musculus pronator teres, musculus pronator quadratus"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Median nerve: passes the cubital fossa medial to the brachial artery",
+          "ar": "العصب المتوسط: بيمرّ في الحفرة المرفقية إنسي للشريان العضدي",
+          "la": "Nervus medianus"
+        },
+        {
+          "en": "Ulnar nerve: behind the medial epicondyle in the cubital tunnel",
+          "ar": "العصب الزندي: خلف اللقيمة الإنسية في النفق المرفقي",
+          "la": "Nervus ulnaris"
+        },
+        {
+          "en": "Radial nerve: divides in the cubital fossa into superficial and deep (posterior interosseous) branches",
+          "ar": "العصب الكعبري: بيتفرّع في الحفرة المرفقية لفرع سطحي وعميق (بين العظمي الخلفي)",
+          "la": "Nervus radialis"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Brachial artery in the cubital fossa, dividing into radial and ulnar arteries",
+          "ar": "الشريان العضدي في الحفرة المرفقية، وبيتفرّع للكعبري والزندي"
+        },
+        {
+          "en": "Anastomosis around the elbow from the collateral and recurrent arteries",
+          "ar": "شبكة تفرعات حول المرفق من الشرايين الجانبية والراجعة"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Lateral epicondylitis (tennis elbow): pain at the common extensor origin, worse on resisted wrist extension.",
+          "ar": "التهاب اللقيمة الوحشية (مرفق التنس): ألم عند منشأ الباسطات المشترك، بيزيد مع بسط الرسغ بمقاومة."
+        },
+        {
+          "en": "Cubital tunnel syndrome: ulnar nerve compression with numbness of the little finger and weak grip.",
+          "ar": "متلازمة النفق المرفقي: انضغاط العصب الزندي بتنميل الخنصر وضعف القبضة."
+        },
+        {
+          "en": "A supracondylar fracture in a child threatens the brachial artery and the median nerve.",
+          "ar": "كسر فوق اللقيمتين عند الطفل بيهدّد الشريان العضدي والعصب المتوسط."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Flexion, extension, pronation and supination, with the forearm locked against the humerus for rotation.",
+          "ar": "الثني والمد والكبّ والبسط، والساعد مثبّت ضد العضد أثناء الدوران."
+        },
+        "muscle_action": {
+          "en": "Biceps flexes and supinates, and is strongest in supination; brachialis flexes regardless of forearm position; triceps extends.",
+          "ar": "ذات الرأسين بيثني ويلفّ لبرّه، وأقوى ما يكون في وضع البسط؛ والعضدية بيثني في أي وضع للساعد؛ والثلاثية بتمدّ."
+        },
+        "origin_insertion": {
+          "en": "Biceps brachii — origin: long head from the supraglenoid tubercle, short head from the coracoid; insertion: radial tuberosity and bicipital aponeurosis.",
+          "ar": "ذات الرأسين العضدية — المنشأ: الرأس الطويل من الحدبة فوق الحقّية، والقصير من الناتئ الغرابي؛ المرتكز: الحدبة الكعبرية والصفاقة ذات الرأسين."
+        },
+        "common_injury": {
+          "en": "Lateral epicondylitis; olecranon bursitis; elbow dislocation after a fall on the outstretched hand.",
+          "ar": "التهاب اللقيمة الوحشية؛ التهاب الجراب الزجي؛ خلع المرفق بعد السقوط على يد ممدودة."
+        },
+        "rehab_note": {
+          "en": "Load the wrist extensors eccentrically for tennis elbow, and never stretch an elbow that is acutely swollen or locked.",
+          "ar": "حمّل باسطات الرسغ لامركزيًا في مرفق التنس، ومتشدّش مرفق متورّم حاد أو مقفول."
+        },
+        "palpation_point": {
+          "en": "The lateral epicondyle, felt as a bony point with the elbow flexed to 90 degrees; the common extensor origin lies just distal to it.",
+          "ar": "اللقيمة الوحشية، بتتحسّ كنقطة عظمية والمرفق مثني ٩٠ درجة؛ ومنشأ الباسطات المشترك تحت منها بشوية."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A patient has pain over the lateral elbow that worsens when lifting a cup with the palm down. Which structure is most likely irritated?",
+          "ar": "مريض عنده ألم على الناحية الوحشية للمرفق بيزيد لما يشيل كوباية والكف لتحت. أنهي تركيب الأرجح متأثر؟"
+        },
+        "options": [
+          {
+            "en": "Common extensor origin at the lateral epicondyle",
+            "ar": "منشأ الباسطات المشترك عند اللقيمة الوحشية"
+          },
+          {
+            "en": "Ulnar nerve in the cubital tunnel",
+            "ar": "العصب الزندي في النفق المرفقي"
+          },
+          {
+            "en": "Biceps tendon at the radial tuberosity",
+            "ar": "وتر ذات الرأسين عند الحدبة الكعبرية"
+          },
+          {
+            "en": "Medial collateral ligament",
+            "ar": "الرباط الجانبي الإنسي"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "Pain on the lateral side with resisted wrist extension is the classic pattern of lateral epicondylitis, an overload of the common extensor origin. Ulnar nerve symptoms are medial and sensory; biceps tendon pain sits in the cubital fossa and is worse with supination.",
+          "ar": "الألم الوحشي مع بسط الرسغ بمقاومة هو النمط الكلاسيكي لالتهاب اللقيمة الوحشية، وهو تحميل زائد على منشأ الباسطات المشترك. أعراض العصب الزندي إنسية وحسية؛ وألم وتر ذات الرأسين في الحفرة المرفقية وبيزيد مع البسط."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 5
+    },
+    {
+      "id": "knee",
+      "status": "full",
+      "order": 5,
+      "names": {
+        "en": "Knee",
+        "ar": "الركبة",
+        "la": "Articulatio genus"
+      },
+      "summary": {
+        "en": "The knee is the largest joint in the body: two condylar joints between the femur and tibia plus a saddle joint between the patella and femur. It depends on ligaments and menisci rather than on bony congruence for stability.",
+        "ar": "الركبة أكبر مفصل في الجسم: مفصلان لقمانيان بين الفخذ والظنبوب، ومفصل سرجي بين الرضفة والفخذ. ثباتها بيعتمد على الأربطة والغضاريف الهلالية مش على تطابق عظمي."
+      },
+      "function": {
+        "en": "Flexion and extension of the leg, with a small terminal rotation that locks the knee in extension. It absorbs landing forces and converts quadriceps pull into movement of the tibia.",
+        "ar": "ثني ومد الساق، مع دوران بسيط في النهاية بيقفل الركبة وهي ممدودة. بتمتص قوى الهبوط، وبتترجم شد الرباعية لحركة في الظنبوب."
+      },
+      "bones": [
+        {
+          "en": "Femur: medial and lateral condyles, intercondylar notch, patellar surface",
+          "ar": "الفخذ: اللقيمتان الإنسية والوحشية، الثلمة بين اللقيمتين، السطح الرضفي"
+        },
+        {
+          "en": "Tibia: medial and lateral plateaus, tibial tuberosity",
+          "ar": "الظنبوب: الصفيحتان الإنسية والوحشية، الحدبة الظنبوبية"
+        },
+        {
+          "en": "Patella, the largest sesamoid bone, and the head of the fibula",
+          "ar": "الرضفة، أكبر عظمة سمسمانية، ورأس الشظية"
+        },
+        {
+          "en": "Joints: tibiofemoral and patellofemoral, with the menisci and the cruciate and collateral ligaments",
+          "ar": "المفاصل: الظنبوبي الفخذي والرضفي الفخذي، مع الغضاريف الهلالية والأربطة الصليبية والجانبية"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Quadriceps femoris: rectus femoris, vastus lateralis, vastus medialis, vastus intermedius",
+          "ar": "الرباعية الفخذية: المستقيمة الفخذية، الوحشية، الإنسية، والمتوسطة",
+          "la": "Musculus quadriceps femoris"
+        },
+        {
+          "en": "Hamstrings: biceps femoris, semitendinosus, semimembranosus",
+          "ar": "المأبضية: ذات الرأسين الفخذية، نصف الوترية، نصف الغشائية",
+          "la": "Musculus biceps femoris, musculus semitendinosus, musculus semimembranosus"
+        },
+        {
+          "en": "Popliteus unlocks the extended knee; gastrocnemius crosses the joint posteriorly",
+          "ar": "المأبضية الصغيرة بتفتح الركبة الممدودة؛ والتوأمية بتعبر المفصل من الخلف",
+          "la": "Musculus popliteus, musculus gastrocnemius"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Femoral nerve (L2–L4): quadriceps and the anterior knee",
+          "ar": "العصب الفخذي (٢–٤ قطني): الرباعية ووش الركبة",
+          "la": "Nervus femoralis"
+        },
+        {
+          "en": "Sciatic nerve: tibial division to the hamstrings, common fibular division to the lateral compartment",
+          "ar": "العصب الوركي: الفرع الظنبوبي للمأبضية، والفرع الشظوي المشترك للحيز الوحشي",
+          "la": "Nervus ischiadicus"
+        },
+        {
+          "en": "Obturator nerve contributes to the adductors and to medial knee sensation",
+          "ar": "العصب السدادي بيساهم في المقرّبات وإحساس الناحية الإنسية للركبة",
+          "la": "Nervus obturatorius"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Popliteal artery, which lies on the back of the joint and is at risk in a posterior dislocation",
+          "ar": "الشريان المأبضي، وبيقع على ظهر المفصل وفيه خطر في الخلع الخلفي"
+        },
+        {
+          "en": "Genicular arteries form a network around the patella and condyles",
+          "ar": "الشرايين الركبية بتعمل شبكة حول الرضفة واللقيمتين"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Anterior cruciate ligament tear: a pop at injury, immediate swelling, and a positive Lachman test.",
+          "ar": "تمزّق الرباط الصليبي الأمامي: صوت طقطقة وقت الإصابة، تورّم فوري، واختبار لاشمان إيجابي."
+        },
+        {
+          "en": "Meniscal tear: pain at the joint line, catching or locking, with swelling hours after the injury.",
+          "ar": "تمزّق الغضروف الهلالي: ألم على خط المفصل، تعليق أو قفل، وتورّم بعد الإصابة بساعات."
+        },
+        {
+          "en": "Patellofemoral pain: diffuse anterior knee pain, worse on stairs, squatting and sitting for long periods.",
+          "ar": "ألم الرضفة والفخذ: ألم منتشر في مقدمة الركبة، بيزيد على السلالم والقرفصاء والجلوس الطويل."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Flexion to about 135 degrees, extension to neutral, and terminal rotation in extension.",
+          "ar": "ثني لحوالي ١٣٥ درجة، ومد للوضع المحايد، ودوران في نهاية المد."
+        },
+        "muscle_action": {
+          "en": "The quadriceps extends the knee; the vastus medialis controls the last 15 degrees; the hamstrings flex and protect the ACL by pulling the tibia back.",
+          "ar": "الرباعية بتمدّ الركبة، والوحشية الإنسية بتتحكم في آخر ١٥ درجة، والمأبضية بتثني وبتحمي الصليبي الأمامي بسحب الظنبوب لورا."
+        },
+        "origin_insertion": {
+          "en": "Rectus femoris — origin: anterior inferior iliac spine and the rim of the acetabulum; insertion: base of the patella, continuing as the patellar tendon to the tibial tuberosity.",
+          "ar": "المستقيمة الفخذية — المنشأ: الشوكة الحرقفية الأمامية السفلية وحافة الحق؛ المرتكز: قاعدة الرضفة، وبتكمّل كوتر رضفي للحدبة الظنبوبية."
+        },
+        "common_injury": {
+          "en": "ACL rupture, meniscal tear, patellofemoral pain and osteoarthritis.",
+          "ar": "تمزّق الصليبي الأمامي، تمزّق الهلالي، ألم الرضفة والفخذ، والفصال العظمي."
+        },
+        "rehab_note": {
+          "en": "Restore quadriceps activation and full passive extension first; add closed-chain loading before open-chain resisted extension, and test hop symmetry before return to sport.",
+          "ar": "رجّع تنشيط الرباعية والمد السلبي الكامل الأول، وبعدها حمّل بسلسلة مقفولة قبل البسط المفتوح بمقاومة، واختبر تماثل النطّ قبل الرجوع للرياضة."
+        },
+        "palpation_point": {
+          "en": "The joint line between the patella and the tibial plateau on each side, and the tibial tuberosity below the patella.",
+          "ar": "خط المفصل بين الرضفة والصفيحة الظنبوبية على كل ناحية، والحدبة الظنبوبية تحت الرضفة."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A footballer twists the knee, hears a pop, and the knee swells within two hours. The Lachman test is positive. Which structure is torn?",
+          "ar": "لاعب كورة لوى ركبته وسمع طقطقة، والركبة تورّمت في خلال ساعتين، واختبار لاشمان إيجابي. أنهي تركيب اتقطع؟"
+        },
+        "options": [
+          {
+            "en": "Anterior cruciate ligament",
+            "ar": "الرباط الصليبي الأمامي"
+          },
+          {
+            "en": "Medial meniscus",
+            "ar": "الغضروف الهلالي الإنسي"
+          },
+          {
+            "en": "Medial collateral ligament",
+            "ar": "الرباط الجانبي الإنسي"
+          },
+          {
+            "en": "Patellar tendon",
+            "ar": "الوتر الرضفي"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "A pop with a rapid haemarthrosis and a positive Lachman test is the anterior cruciate ligament. A meniscal tear swells more slowly, and a collateral ligament injury gives laxity on valgus or varus stress rather than on anterior translation.",
+          "ar": "الطقطقة مع تورّم دموي سريع واختبار لاشمان إيجابي = الرباط الصليبي الأمامي. تمزّق الهلالي بيتورّم أبطأ، وإصابة الرباط الجانبي بتدي ارتخاء مع إجهاد الأروح أو الفحج مش مع الانزلاق الأمامي."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 13
+    },
+    {
+      "id": "chest",
+      "status": "full",
+      "order": 6,
+      "names": {
+        "en": "Chest",
+        "ar": "الصدر",
+        "la": "Thorax"
+      },
+      "summary": {
+        "en": "The thorax is a bony cage of twelve thoracic vertebrae, twelve pairs of ribs and the sternum, closed below by the diaphragm. It protects the heart and lungs and changes volume with every breath.",
+        "ar": "الصدر قفص عظمي من ١٢ فقرة صدرية و١٢ زوج أضلاع والقص، ومقفول من تحت بالحجاب الحاجز. بيحمي القلب والرئتين وبيغيّر حجمه مع كل نفس."
+      },
+      "function": {
+        "en": "Ventilation and protection. The diaphragm descends and the ribs rise like a bucket handle on inspiration, increasing thoracic volume and dropping intrathoracic pressure so air enters.",
+        "ar": "التهوية والحماية. الحجاب بينزل والأضلاع بتطلع زي مقبض السطل في الشهيق، فحجم الصدر بيزيد والضغط جوّه بيقل والهوا بيدخل."
+      },
+      "bones": [
+        {
+          "en": "Sternum: manubrium, body, xiphoid process",
+          "ar": "القص: القبضة، الجسم، الناتئ الرهابي"
+        },
+        {
+          "en": "Twelve pairs of ribs: seven true, three false, two floating",
+          "ar": "١٢ زوج أضلاع: ٧ حقيقية، ٣ كاذبة، ٢ سائبة"
+        },
+        {
+          "en": "Twelve thoracic vertebrae and the costal cartilages",
+          "ar": "١٢ فقرة صدرية والغضاريف الضلعية"
+        },
+        {
+          "en": "Joints: sternocostal, costochondral, costovertebral, sternoclavicular",
+          "ar": "المفاصل: القصية الضلعية، الضلعية الغضروفية، الضلعية الفقرية، القصية الترقوية"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Diaphragm: the principal muscle of inspiration, phrenic nerve C3–C5",
+          "ar": "الحجاب الحاجز: العضلة الأساسية للشهيق، وعصبه الفريقي من ٣–٥ عنقي",
+          "la": "Diaphragma"
+        },
+        {
+          "en": "External intercostals elevate the ribs; internal intercostals depress them in forced expiration",
+          "ar": "بين الأضلاع الخارجية بترفع الأضلاع؛ والداخلية بتنزّلها في الزفير القوي",
+          "la": "Musculi intercostales externi et interni"
+        },
+        {
+          "en": "Pectoralis major and minor, serratus anterior and scalenes act as accessory muscles",
+          "ar": "الصدرية الكبرى والصغرى، والمنشارية الأمامية، والسلّمية كعضلات مساعدة",
+          "la": "Musculus pectoralis major, musculus serratus anterior"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Intercostal nerves T1–T11: segmental sensation and motor supply to the chest wall",
+          "ar": "الأعصاب بين الأضلاع من ١ لـ ١١ صدري: إحساس وتغذية حركية لجدار الصدر",
+          "la": "Nervi intercostales"
+        },
+        {
+          "en": "Phrenic nerve (C3–C5): the sole motor supply to the diaphragm",
+          "ar": "العصب الفريقي (٣–٥ عنقي): التغذية الحركية الوحيدة للحجاب",
+          "la": "Nervus phrenicus"
+        },
+        {
+          "en": "Vagus nerve supplies the airway and the visceral pleura",
+          "ar": "العصب المبهم بيغذي المجرى الهوائي والجنبة الحشوية",
+          "la": "Nervus vagus"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Internal thoracic artery and its anterior intercostal branches",
+          "ar": "الشريان الصدري الباطن وفروعه بين الأضلاع الأمامية"
+        },
+        {
+          "en": "Posterior intercostal arteries from the aorta",
+          "ar": "الشرايين بين الأضلاع الخلفية من الأبهر"
+        },
+        {
+          "en": "Azygos and hemiazygos veins drain the chest wall",
+          "ar": "الأوردة الفردية ونصف الفردية بتصرّف جدار الصدر"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Rib fracture: focal pain on inspiration and on palpation; the middle ribs are most often involved.",
+          "ar": "كسر الضلع: ألم موضعي مع الشهيق والجس، والأضلاع الوسطى أكتر إصابة."
+        },
+        {
+          "en": "Pneumothorax: sudden pleuritic pain and breathlessness with reduced breath sounds on the affected side.",
+          "ar": "استرواح الصدر: ألم جنبي مفاجئ وضيق نفس، وأصوات تنفس ضعيفة على الناحية المصابة."
+        },
+        {
+          "en": "Flail chest from multiple adjacent rib fractures produces paradoxical movement and needs urgent support.",
+          "ar": "الصدر الرخو من كسور أضلاع متجاورة بيعمل حركة متناقضة ومحتاج دعم عاجل."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Rib elevation and depression, diaphragmatic excursion, and thoracic extension and rotation.",
+          "ar": "ارتفاع وانخفاض الأضلاع، حركة الحجاب، ومد ودوران الفقرات الصدرية."
+        },
+        "muscle_action": {
+          "en": "The diaphragm flattens on inspiration, lowering intrathoracic pressure; the intercostals stiffen the chest wall so the volume change moves air rather than the wall.",
+          "ar": "الحجاب بيتسطّح في الشهيق فيقلّل الضغط داخل الصدر؛ وبين الأضلاع بيصلّب الجدار عشان تغيّر الحجم يحرّك هوا مش جدار."
+        },
+        "origin_insertion": {
+          "en": "Diaphragm — origin: xiphoid, lower six ribs and costal cartilages, lumbar crura; insertion: central tendon.",
+          "ar": "الحجاب الحاجز — المنشأ: الناتئ الرهابي، آخر ست أضلاع وغضاريفها، والساقان القطنيتان؛ المرتكز: الوتر المركزي."
+        },
+        "common_injury": {
+          "en": "Rib fracture, intercostal muscle strain, and post-operative breathing restriction after thoracic or abdominal surgery.",
+          "ar": "كسر الضلع، شد عضلات بين الأضلاع، ومحدودية التنفس بعد جراحات الصدر أو البطن."
+        },
+        "rehab_note": {
+          "en": "Teach diaphragmatic breathing and supported huffing rather than forceful coughing after a rib fracture; add inspiratory muscle training when the patient avoids deep breaths.",
+          "ar": "علّم تنفس الحجاب والنفخ المدعوم بدل الكحة العنيفة بعد كسر الضلع، وأضف تمرين عضلات الشهيق لما المريض يتجنّب النفس العميق."
+        },
+        "palpation_point": {
+          "en": "The sternal angle, where the second costal cartilage meets the sternum, the landmark for counting ribs.",
+          "ar": "زاوية القص، حيث الغضروف الضلعي الثاني بيقابل القص، وهي علامة عدّ الأضلاع."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A patient with a complete spinal cord injury at C4 has lost spontaneous breathing. Why does a lesion at this level stop the diaphragm?",
+          "ar": "مريض بإصابة كاملة للحبل الشوكي عند الفقرة العنقية الرابعة فقد التنفس التلقائي. ليه إصابة على المستوى ده بتوقف الحجاب؟"
+        },
+        "options": [
+          {
+            "en": "The phrenic nerve arises from C3–C5 and the diaphragm loses its only motor supply",
+            "ar": "العصب الفريقي بيطلع من ٣–٥ عنقي، والحجاب بيفقد تغذيته الحركية الوحيدة"
+          },
+          {
+            "en": "The intercostal nerves are interrupted below T1",
+            "ar": "الأعصاب بين الأضلاع بتتقطع تحت الفقرة الصدرية الأولى"
+          },
+          {
+            "en": "The vagus nerve is severed at the neck",
+            "ar": "العصب المبهم بيتقطع في الرقبة"
+          },
+          {
+            "en": "The diaphragm is a voluntary muscle supplied by the thoracic cord",
+            "ar": "الحجاب عضلة إرادية بيغذيها الحبل الصدري"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "The diaphragm is the only muscle of quiet inspiration and its sole motor supply is the phrenic nerve from C3, C4 and C5. A lesion at C4 therefore removes diaphragmatic control; intercostal paralysis alone would not stop breathing.",
+          "ar": "الحجاب هو العضلة الوحيدة للشهيق الهادئ، وتغذيته الحركية الوحيدة من العصب الفريقي ٣ و٤ و٥ عنقي. فإصابة على الرابعة بتشيل التحكم في الحجاب؛ وشلل بين الأضلاع لوحده مابيوقفش التنفس."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 8
+    },
+    {
+      "id": "spine",
+      "status": "full",
+      "order": 7,
+      "names": {
+        "en": "Spine",
+        "ar": "العمود الفقري",
+        "la": "Columna vertebralis"
+      },
+      "summary": {
+        "en": "The vertebral column runs from the skull to the pelvis: seven cervical, twelve thoracic, five lumbar vertebrae, then the sacrum and coccyx. Its four curves act as a spring that absorbs load and keeps the head balanced over the feet.",
+        "ar": "العمود الفقري بيمتد من الجمجمة للحوض: ٧ فقرات عنقية، ١٢ صدرية، ٥ قطنية، وبعدها العجز والعصعص. انحناءاته الأربعة بتعمل زي السوستة بتمتص الحمل وبتوازن الراس فوق القدمين."
+      },
+      "function": {
+        "en": "Supports the trunk, protects the spinal cord and nerve roots, and allows the graded movement of the whole body. The disc and the facet joints share load, while the deep muscles hold each segment steady.",
+        "ar": "بيسند الجذع، وبيحمي الحبل الشوكي وجذور الأعصاب، وبيسمح بحركة متدرجة للجسم كله. القرص والمفاصل الوجيهية بيتقاسموا الحمل، والعضلات العميقة بتثبّت كل مقطع."
+      },
+      "bones": [
+        {
+          "en": "Cervical: 7 vertebrae; C1 (atlas) and C2 (axis) allow most rotation",
+          "ar": "العنقية: ٧ فقرات؛ الأولى (الأطلس) والثانية (المحور) بيدّوا معظم الدوران"
+        },
+        {
+          "en": "Thoracic: 12 vertebrae, each carrying a pair of ribs",
+          "ar": "الصدرية: ١٢ فقرة، كل واحدة حاملة زوج أضلاع"
+        },
+        {
+          "en": "Lumbar: 5 large vertebrae built for load bearing",
+          "ar": "القطنية: ٥ فقرات كبيرة مبنية لتحمّل الوزن"
+        },
+        {
+          "en": "Sacrum (5 fused) and coccyx (3–5 fused); intervertebral discs and facet joints between the bodies",
+          "ar": "العجز (٥ ملتحمة) والعصعص (٣–٥ ملتحمة)؛ والأقراص بين الفقرات والمفاصل الوجيهية"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Erector spinae: iliocostalis, longissimus, spinalis; extension and side bending",
+          "ar": "ناصبة الفقرات: الحرقفية الضلعية، الأطول، الشوكية؛ للمد والانحناء الجانبي",
+          "la": "Musculus erector spinae"
+        },
+        {
+          "en": "Multifidus: segmental stability between adjacent vertebrae",
+          "ar": "المتعددة الفلقات: ثبات مقطعي بين الفقرات المتجاورة",
+          "la": "Musculus multifidus"
+        },
+        {
+          "en": "Transversus abdominis and the abdominal wall generate intra-abdominal pressure that unloads the discs",
+          "ar": "المستعرضة البطنية وجدار البطن بيعملوا ضغط داخل بطني بيخفّف الحمل عن الأقراص",
+          "la": "Musculus transversus abdominis"
+        },
+        {
+          "en": "Quadratus lumborum side-bends and stabilises the lumbar spine",
+          "ar": "المربعة القطنية بتعمل انحناء جانبي وبتثبّت القطنية",
+          "la": "Musculus quadratus lumborum"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "31 pairs of spinal nerves: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal",
+          "ar": "٣١ زوج أعصاب شوكية: ٨ عنقية، ١٢ صدرية، ٥ قطنية، ٥ عجزية، وواحد عصعصي",
+          "la": "Nervi spinales"
+        },
+        {
+          "en": "Cauda equina: the lumbar and sacral roots below L1, at risk in a large disc herniation",
+          "ar": "ذنب الفرس: الجذور القطنية والعجزية تحت الفقرة القطنية الأولى، وفيه خطر في الانزلاق الغضروفي الكبير",
+          "la": "Cauda equina"
+        },
+        {
+          "en": "Vertebral arteries run in the transverse foramina of C6 to C1",
+          "ar": "الشرايين الفقرية بتمشي في الثقوب المستعرضة من السادسة العنقية للأولى",
+          "la": "Arteriae vertebrales"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Segmental arteries from the aorta and its branches supply the vertebral bodies",
+          "ar": "شرايين مقطعية من الأبهر وفروعه بتغذي أجسام الفقرات"
+        },
+        {
+          "en": "Vertebral and basilar arteries supply the cervical cord and brainstem",
+          "ar": "الشرايين الفقرية والقاعدية بتغذي الحبل العنقي وجذع المخ"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Lumbar disc herniation most often at L4–L5 or L5–S1, with radiating leg pain in a dermatomal pattern.",
+          "ar": "الانزلاق الغضروفي القطني أكتر شيوعًا عند ٤–٥ قطنية أو ٥ قطنية–١ عجزية، بألم ممتد في الرجل على نمط جلدي."
+        },
+        {
+          "en": "Red flags: saddle anaesthesia, bladder or bowel change, progressive weakness, night pain, weight loss, trauma or cancer history.",
+          "ar": "علامات الخطر: تنميل في منطقة السرج، تغيّر في البول أو البراز، ضعف متزايد، ألم ليلي، نقص وزن، تاريخ إصابة أو سرطان."
+        },
+        {
+          "en": "Lumbar spinal stenosis gives buttock and thigh pain on walking that eases on sitting, with a wide-based gait.",
+          "ar": "ضيق القناة القطنية بيدي ألم في المقعدة والفخذ مع المشي بيرتاح بالجلوس، ومشية بقاعدة عريضة."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Flexion, extension, side bending and rotation, with the cervical spine most mobile and the thoracic spine built for rotation.",
+          "ar": "ثني ومد وانحناء جانبي ودوران؛ والعنقية أكترهم حركة، والصدرية مبنية للدوران."
+        },
+        "muscle_action": {
+          "en": "Erector spinae extends the trunk; multifidus controls each segment; transversus abdominis stiffens the trunk before limb movement.",
+          "ar": "ناصبة الفقرات بتمدّ الجذع؛ والمتعددة الفلقات بتتحكم في كل مقطع؛ والمستعرضة البطنية بتصلّب الجذع قبل حركة الأطراف."
+        },
+        "origin_insertion": {
+          "en": "Erector spinae — origin: the common tendon on the sacrum, iliac crest and spinous processes; insertion: ribs, transverse and spinous processes, and the mastoid process.",
+          "ar": "ناصبة الفقرات — المنشأ: وتر مشترك على العجز والحرقفة والنواتئ الشوكية؛ المرتكز: الأضلاع والنواتئ المستعرضة والشوكية والناتئ الخشائي."
+        },
+        "common_injury": {
+          "en": "Lumbar disc herniation, spondylolisthesis, and acute non-specific low back pain.",
+          "ar": "الانزلاق الغضروفي القطني، الانزلاق الفقاري، وألم أسفل الظهر الحاد غير النوعي."
+        },
+        "rehab_note": {
+          "en": "Start with motor control and breathing rather than heavy flexion; screen for red flags at every visit, and progress to loaded hip hinge work before return to lifting.",
+          "ar": "ابدأ بالتحكم الحركي والتنفس مش بالثني الثقيل، وافحص علامات الخطر كل زيارة، واتقدّم لتمارين مفصل الورك المحمّلة قبل الرجوع للرفع."
+        },
+        "palpation_point": {
+          "en": "The spinous processes in the midline, and the posterior superior iliac spine as the dimples of Venus at the level of S2.",
+          "ar": "النواتئ الشوكية في الخط الناصف، والشوكة الحرقفية الخلفية العلوية عند نقرة فينوس بمستوى الفقرة العجزية الثانية."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A patient with acute low back pain reports numbness around the anus, urinary retention and weakness of both legs. What is the priority?",
+          "ar": "مريض بألم حاد أسفل الظهر بيشتكي تنميل حول الشرج، احتباس بول، وضعف في الرجلين. إيه الأولوية؟"
+        },
+        "options": [
+          {
+            "en": "Urgent referral for suspected cauda equina syndrome",
+            "ar": "إحالة عاجلة للاشتباه في متلازمة ذنب الفرس"
+          },
+          {
+            "en": "Begin lumbar flexion exercises at home",
+            "ar": "البدء بتمارين ثني القطنية في البيت"
+          },
+          {
+            "en": "Reassure and review in six weeks",
+            "ar": "طمأنة والمتابعة بعد ستة أسابيع"
+          },
+          {
+            "en": "Apply traction and heat",
+            "ar": "تطبيق الشد والحرارة"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "Saddle anaesthesia with bladder dysfunction and bilateral weakness is cauda equina syndrome until proven otherwise and needs emergency imaging and decompression. Exercise, reassurance or physical modalities would delay surgery and risk permanent deficit.",
+          "ar": "تنميل منطقة السرج مع خلل في المثانة وضعف في الناحيتين = متلازمة ذنب الفرس لحد ما يثبت العكس، ومحتاجة تصوير وعمل جراحي طارئ. التمارين أو الطمأنة أو الوسائل الفيزيائية بتأخّر الجراحة وتعرّض المريض لعجز دائم."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 9
+    },
+    {
+      "id": "foot",
+      "status": "full",
+      "order": 8,
+      "names": {
+        "en": "Foot",
+        "ar": "القدم",
+        "la": "Pes"
+      },
+      "summary": {
+        "en": "The foot carries 26 bones arranged in three arches, plus the plantar fascia and the intrinsic muscles. It absorbs the impact of landing and turns it into forward propulsion.",
+        "ar": "القدم فيها ٢٦ عظمة مرتبة في تلات أقواس، مع الصفاق الأخمصي والعضلات الداخلية. بتمتص صدمة الهبوط وبتحوّلها لدفع للأمام."
+      },
+      "function": {
+        "en": "Weight bearing and propulsion. The medial longitudinal arch acts as a spring in stance, and the foot becomes a rigid lever at toe-off through the windlass mechanism of the plantar fascia.",
+        "ar": "تحمّل الوزن والدفع. القوس الطولي الإنسي بيعمل زي السوستة في الوقوف، والقدم بتبقى رافعة صلبة وقت الدفع من الصوابع بميكانيزم اللفّاف في الصفاق الأخمصي."
+      },
+      "bones": [
+        {
+          "en": "Tarsals: calcaneus, talus, navicular, cuboid, three cuneiforms",
+          "ar": "عظام الرصغ: العقبي، الكاحلي، الزورقي، النردي، والوتديان الثلاثة"
+        },
+        {
+          "en": "Metatarsals I–V and the phalanges (two in the great toe, three in the others)",
+          "ar": "عظام المشط من الأول للخامس والسلاميات (اتنين في الإبهام وتلاتة في الباقي)"
+        },
+        {
+          "en": "Arches: medial longitudinal, lateral longitudinal and transverse",
+          "ar": "الأقواس: الطولي الإنسي، الطولي الوحشي، والمستعرض"
+        },
+        {
+          "en": "Joints: subtalar, talonavicular, calcaneocuboid, tarsometatarsal, metatarsophalangeal",
+          "ar": "المفاصل: تحت الكاحلي، الكاحلي الزورقي، العقبي النردي، الرصغي المشطي، والمشطي السلامي"
+        }
+      ],
+      "muscles": [
+        {
+          "en": "Tibialis anterior dorsiflexes and inverts; tibialis posterior supports the medial arch",
+          "ar": "الظنبوبية الأمامية بتبسط وتقلب لداخل؛ والخلفية بتسند القوس الإنسي",
+          "la": "Musculus tibialis anterior, musculus tibialis posterior"
+        },
+        {
+          "en": "Peroneus longus and brevis evert the foot and stabilise the lateral ankle",
+          "ar": "الشظوية الطويلة والقصيرة بتقلب لبرّه وبتثبّت الكاحل الوحشي",
+          "la": "Musculus peroneus longus, musculus peroneus brevis"
+        },
+        {
+          "en": "Gastrocnemius and soleus plantarflex and drive push-off",
+          "ar": "التوأمية والنعلية بتبسط أخمصيًا وبتدفع في نهاية المشية",
+          "la": "Musculus gastrocnemius, musculus soleus"
+        },
+        {
+          "en": "Intrinsic muscles (lumbricals, interossei, flexor digitorum brevis) fine-tune the toes",
+          "ar": "العضلات الداخلية (الدودية، بين العظمية، قابضة الصوابع القصيرة) بتضبط الصوابع",
+          "la": "Musculi intrinseci pedis"
+        }
+      ],
+      "nerves": [
+        {
+          "en": "Tibial nerve: plantar sensation and the small muscles of the sole",
+          "ar": "العصب الظنبوبي: إحساس الأخمص وعضلاته الصغيرة",
+          "la": "Nervus tibialis"
+        },
+        {
+          "en": "Deep and superficial fibular nerves: dorsiflexion, eversion and dorsal sensation",
+          "ar": "الأعصاب الشظوية العميقة والسطحية: البسط والقلب للخارج وإحساس الظهر",
+          "la": "Nervus fibularis profundus et superficialis"
+        },
+        {
+          "en": "Sural nerve supplies the lateral border and heel",
+          "ar": "العصب الربلي بيغذي الحافة الوحشية والكعب",
+          "la": "Nervus suralis"
+        }
+      ],
+      "blood_supply": [
+        {
+          "en": "Dorsalis pedis artery on the dorsum, palpable between the first and second metatarsals",
+          "ar": "شريان ظهر القدم على الظهر، بيتحسّ بين أول وثاني عظم مشط"
+        },
+        {
+          "en": "Posterior tibial artery behind the medial malleolus, dividing into plantar arteries",
+          "ar": "الشريان الظنبوبي الخلفي خلف الكعب الإنسي، وبيتفرّع لشرايين أخمصية"
+        }
+      ],
+      "clinical_notes": [
+        {
+          "en": "Plantar fasciitis: first-step pain under the heel that eases with walking and returns after rest.",
+          "ar": "التهاب الصفاق الأخمصي: ألم تحت الكعب مع أول خطوة بيرتاح بالمشي وبيرجع بعد الراحة."
+        },
+        {
+          "en": "Lateral ankle sprain usually tears the anterior talofibular ligament on inversion.",
+          "ar": "التواء الكاحل الوحشي غالبًا بيقطع الرباط الكاحلي الشظوي الأمامي مع القلب للداخل."
+        },
+        {
+          "en": "Metatarsal stress fracture: localised pain after a sudden increase in running load, with tenderness over one metatarsal shaft.",
+          "ar": "كسر إجهادي في المشط: ألم موضعي بعد زيادة مفاجئة في الجري، مع وجع على جسم عظم مشط واحد."
+        }
+      ],
+      "physiotherapy": {
+        "movement": {
+          "en": "Dorsiflexion, plantarflexion, inversion and eversion at the ankle; flexion and extension of the toes.",
+          "ar": "بسط وثني أخمصي وقلب لداخل ولبرّه عند الكاحل؛ وثني ومد الصوابع."
+        },
+        "muscle_action": {
+          "en": "Tibialis posterior inverts and supports the arch in single-leg stance; the calf raises the heel; the intrinsics hold the toes flat during push-off.",
+          "ar": "الظنبوبية الخلفية بتقلب لداخل وبتسند القوس في الوقوف على رجل واحدة؛ والسمانة بترفع الكعب؛ والداخلية بتحافظ على الصوابع مفرودة وقت الدفع."
+        },
+        "origin_insertion": {
+          "en": "Tibialis posterior — origin: interosseous membrane and the posterior surfaces of tibia and fibula; insertion: navicular tuberosity, with slips to the cuneiforms and metatarsal bases.",
+          "ar": "الظنبوبية الخلفية — المنشأ: الغشاء بين العظمي والسطح الخلفي للظنبوب والشظية؛ المرتكز: حدبة الزورقي، مع امتدادات للوتديين وقواعد المشط."
+        },
+        "common_injury": {
+          "en": "Plantar fasciitis, lateral ankle sprain, Achilles tendinopathy and metatarsal stress fracture.",
+          "ar": "التهاب الصفاق الأخمصي، التواء الكاحل الوحشي، اعتلال وتر أخيل، والكسر الإجهادي في المشط."
+        },
+        "rehab_note": {
+          "en": "Load the calf through progressive heel raises before running again; in an acute sprain restore dorsiflexion range and single-leg balance before return to sport.",
+          "ar": "حمّل السمانة برفع الكعب المتدرج قبل الرجوع للجري؛ وفي الالتواء الحاد رجّع مدى البسط وتوازن الرجل الواحدة قبل الرياضة."
+        },
+        "palpation_point": {
+          "en": "The medial calcaneal tuberosity, where the plantar fascia takes origin, and the navicular tuberosity on the medial arch.",
+          "ar": "الحدبة العقبية الإنسية، حيث منشأ الصفاق الأخمصي، وحدبة الزورقي على القوس الإنسي."
+        }
+      },
+      "exam_question": {
+        "question": {
+          "en": "A runner has sharp pain under the heel on the first steps of the morning that eases after a few minutes. Which structure is most likely involved?",
+          "ar": "لاعب جري عنده ألم حاد تحت الكعب في أول خطوات الصبح بيرتاح بعد دقايق. أنهي تركيب الأرجح متأثر؟"
+        },
+        "options": [
+          {
+            "en": "Plantar fascia at its calcaneal origin",
+            "ar": "الصفاق الأخمصي عند منشأه العقبي"
+          },
+          {
+            "en": "Achilles tendon at its insertion",
+            "ar": "وتر أخيل عند مرتكزه"
+          },
+          {
+            "en": "Anterior talofibular ligament",
+            "ar": "الرباط الكاحلي الشظوي الأمامي"
+          },
+          {
+            "en": "Tibialis anterior tendon",
+            "ar": "وتر الظنبوبية الأمامية"
+          }
+        ],
+        "answer_index": 0,
+        "explanation": {
+          "en": "First-step pain directly under the heel is the classic presentation of plantar fasciitis, an overload of the fascia at the medial calcaneal tuberosity. Achilles pain sits at the back of the heel; a lateral ligament injury follows a twist; tibialis anterior pain is on the dorsum.",
+          "ar": "ألم أول خطوة تحت الكعب مباشرة هو الشكل الكلاسيكي لالتهاب الصفاق الأخمصي، وهو تحميل زائد على الصفاق عند الحدبة العقبية الإنسية. ألم أخيل في ضهر الكعب، وإصابة الرباط الوحشي بتحصل بعد لوّي، وألم الظنبوبية الأمامية على الظهر."
+        }
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      },
+      "anatomical_order": 16
+    },
+    {
+      "id": "neck",
+      "status": "stub",
+      "order": 9,
+      "anatomical_order": 2,
+      "names": {
+        "en": "Neck",
+        "ar": "الرقبة",
+        "la": "Regio colli"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "abdomen",
+      "status": "stub",
+      "order": 10,
+      "anatomical_order": 10,
+      "names": {
+        "en": "Abdomen",
+        "ar": "البطن",
+        "la": "Regio abdominis"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "pelvis_hip",
+      "status": "stub",
+      "order": 11,
+      "anatomical_order": 11,
+      "names": {
+        "en": "Pelvis and hip",
+        "ar": "الحوض والورك",
+        "la": "Pelvis et regio coxae"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "arm",
+      "status": "stub",
+      "order": 12,
+      "anatomical_order": 4,
+      "names": {
+        "en": "Arm",
+        "ar": "الذراع",
+        "la": "Brachium"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "forearm_wrist",
+      "status": "stub",
+      "order": 13,
+      "anatomical_order": 6,
+      "names": {
+        "en": "Forearm and wrist",
+        "ar": "الساعد والرسغ",
+        "la": "Antebrachium et carpus"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "thigh",
+      "status": "stub",
+      "order": 14,
+      "anatomical_order": 12,
+      "names": {
+        "en": "Thigh",
+        "ar": "الفخذ",
+        "la": "Regio femoris"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "leg",
+      "status": "stub",
+      "order": 15,
+      "anatomical_order": 14,
+      "names": {
+        "en": "Leg",
+        "ar": "الساق",
+        "la": "Regio cruris"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    },
+    {
+      "id": "ankle",
+      "status": "stub",
+      "order": 16,
+      "anatomical_order": 15,
+      "names": {
+        "en": "Ankle",
+        "ar": "الكاحل",
+        "la": "Articulatio talocruralis"
+      },
+      "coming_soon": {
+        "en": "Coming soon",
+        "ar": "قريبًا"
+      },
+      "draft": {
+        "en": "Draft, awaiting medical review",
+        "ar": "مسودة، في انتظار المراجعة الطبية"
+      }
+    }
+  ]
+}

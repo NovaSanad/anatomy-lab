@@ -1,0 +1,16 @@
+{
+  "name": "Anatomy Lab",
+  "short_name": "Anatomy Lab",
+  "description": "Free, offline anatomy and movement study app for medicine and physiotherapy students.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
