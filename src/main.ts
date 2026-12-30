@@ -183,7 +183,8 @@ function study() {
       <div class="stage-col">
         <div class="study__layers">${layers.map(([k, l]) =>
           `<button class="chip ${k === layer ? 'is-on' : ''}" data-layer="${k}">${l}</button>`).join('')}</div>
-        <div class="study__stage"><div class="stage-grid"></div><div class="body-wrap">${BODY_SVG}</div></div>
+        <div class="study__stage"><div class="stage-grid"></div>
+          <div class="body-wrap" id="stage3d">${BODY_SVG}</div></div>
       </div>
       <aside class="panel">${(() => {
         const r = selId ? data.regions.find((x) => x.id === selId) : null;
@@ -195,12 +196,13 @@ function study() {
       })()}</aside>
     </div>
   </div>`);
-  const svg = app.querySelector<SVGElement>('#bodySvg')!;
-  svg.dataset.active = layer;
-  paintHotspots();
+  // 3D stage: viewer.ts is ready and tested against the real mesh, but the model is
+  // still 79 MB, so Study keeps the vector figure until it is compressed.
+  const svg = app.querySelector<SVGElement>('#bodySvg');
+  if (svg) { svg.dataset.active = layer; paintHotspots(); }
   app.querySelectorAll<HTMLButtonElement>('[data-layer]').forEach((b) => b.onclick = () => {
     layer = b.dataset.layer!;
-    svg.dataset.active = layer;
+    if (svg) svg.dataset.active = layer;
     app.querySelectorAll('[data-layer]').forEach((c) => c.classList.toggle('is-on', (c as HTMLElement).dataset.layer === layer));
   });
   const select = (id: string) => {
