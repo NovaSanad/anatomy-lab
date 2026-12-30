@@ -121,7 +121,8 @@ function home() {
     </div>
     <div class="home__meta"><span class="meta-pill"><b>16</b> ${lang === 'ar' ? 'منطقة' : 'regions'}</span>
       <i class="meta-sep"></i><span class="meta-pill"><b>5</b> ${lang === 'ar' ? 'طبقات' : 'layers'}</span>
-      <i class="meta-sep"></i><span class="meta-pill">${lang === 'ar' ? 'يشتغل أوفلاين' : 'Works offline'}</span></div>
+      <i class="meta-sep"></i><span class="meta-pill">${lang === 'ar' ? 'يشتغل أوفلاين' : 'Works offline'}</span>
+      <i class="meta-sep"></i><button class="meta-pill" id="credits" style="cursor:pointer">${lang === 'ar' ? 'المصادر' : 'Credits'}</button></div>
     <button class="btn btn--primary btn--block" id="installBtn" style="display:none">${lang === 'ar' ? 'ثبّت التطبيق' : 'Install the app'}</button>
   </div>`);
 
@@ -140,6 +141,7 @@ function home() {
       ib.style.display = 'none';
     };
   }
+  app.querySelector('#credits')!.addEventListener('click', () => credits());
   const s = app.querySelector<HTMLInputElement>('#search')!;
   s.oninput = () => {
     const q = s.value.trim().toLowerCase();
@@ -452,6 +454,37 @@ function camera() {
   app.querySelector<HTMLElement>('[data-go="home"]')!.onclick = () => route('home');
 }
 
+function credits() {
+  shell(`<div class="credits">
+    <div class="topbar" style="margin:-22px -20px 0;padding:10px 20px;border:0">
+      <button class="icon-btn" id="back">←</button>
+      <div class="stack" style="gap:1px"><span class="topbar__title">${lang === 'ar' ? 'المصادر' : 'Credits'}</span>
+        <span class="topbar__sub">Anatomy Lab · v${data.meta.version}</span></div>
+    </div>
+    <div class="note"><span class="ico">!</span><div>
+      <b style="font-size:13.5px">${t(data.meta.disclaimer)}</b>
+      <p>${lang === 'ar'
+        ? 'التطبيق ده وسيلة مراجعة للطلبة. مابيغنيش عن كتاب ولا أطلس ولا رأي طبيب، وممنوع استخدامه لتقييم مريض أو علاجه.'
+        : 'Anatomy Lab is a revision aid for students. It does not replace a textbook, an atlas or a clinician, and it must never be used to assess or treat a patient.'}</p>
+    </div></div>
+    <div class="card-flat" style="padding:4px 14px">
+      <div class="credit-row"><span class="stack grow" style="gap:0">
+        <span class="k">${lang === 'ar' ? 'بيانات التشريح' : 'Anatomy data'}</span>
+        <span class="v">Z-Anatomy, open-source 3D anatomy, CC BY-SA 4.0</span></span></div>
+      <div class="credit-row"><span class="stack grow" style="gap:0">
+        <span class="k">${lang === 'ar' ? 'الخطوط' : 'Typefaces'}</span>
+        <span class="v">Inter and Cairo, SIL Open Font License 1.1</span></span></div>
+      <div class="credit-row"><span class="stack grow" style="gap:0">
+        <span class="k">${lang === 'ar' ? 'النسخة' : 'Version'}</span>
+        <span class="v">1.0.0 · ${lang === 'ar' ? 'مسودة، في انتظار المراجعة الطبية' : 'Draft, awaiting medical review'}</span></span></div>
+      <div class="credit-row"><span class="stack grow" style="gap:0">
+        <span class="k">${lang === 'ar' ? 'بدون حساب' : 'No account, no tracking'}</span>
+        <span class="v">${lang === 'ar' ? 'كل حاجة على جهازك.' : 'Everything stays on your device.'}</span></span></div>
+    </div>
+  </div>`);
+  app.querySelector('#back')!.addEventListener('click', () => route('home'));
+}
+
 function setLang(l: Lang) {
   lang = l;
   document.documentElement.lang = l;
@@ -465,6 +498,7 @@ function route(to: string) {
   else if (to === 'quiz') startQuiz();
   else if (to === 'camera') camera();
   else if (to === 'detail' && openId) open(openId);
+  else if (to === 'credits') credits();
 }
 
 async function boot() {
